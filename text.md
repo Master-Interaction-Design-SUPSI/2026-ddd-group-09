@@ -1,7 +1,7 @@
 ---
 title: "Camouflage Against Facial Recognition: Material Strategies to Interfere with AI Surveillance"
 
-authors: Elena Nobis - Giulia Giussani 
+authors: Elena Nobis - Giulia Giussani
 ---
 This project explores *visual camouflage* techniques designed to interfere with AI-based facial recognition systems. Within the theme of *Materialities of AI*, it looks at how surveillance is physically embedded in cameras, faces and bodies, and how makeup, hairstyles, garments and accessories can disrupt it. Camouflage is read as a form of {#116964|visual resistance} to technological surveillance. [[our lens|This is our perspective on the phenomenon.|type=note;color=green]]
 
