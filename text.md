@@ -12,16 +12,3 @@ We built a dataset of 123 examples from 35 sources: research (69), projects (35)
 {#f28c1e|Infrared} and {#3b82f6|thermal} materials are rarest: an anti-paparazzi scarf that bounces the flash [[ISHU|https://digitalsynopsis.com/design/ishu-scarf-flash-photos-invisibile-anti-paparazzi/|type=bibliography]] [[ishu scarf]], or metallized fabrics that hide body heat. [[Stealth Wear|https://adam.harvey.studio/stealth-wear/|type=bibliography]] [[stealth wear]] [[thermal fabrics]] [[thermal filters]]
 AI reads faces through contrast, symmetry and visible features. AI makeup is tested on photos; street techniques expose the wearer. Hiding from machines often means standing out to humans. [[camouflage faces]]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
