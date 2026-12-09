@@ -1,5 +1,5 @@
 ---
-title:Camouflage as Material Resistance to AI
+title: Camouflage as Material Resistance to AI
 
 authors: Elena Nobis - Giulia Giussani
 ---
